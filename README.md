@@ -4,6 +4,8 @@
 
 > 42 Roma Elis — custom reimplementation of `printf(3)`
 
+![printf and ft_printf printing the same lines](docs/terminal.png)
+
 ---
 
 ## Folder structure
